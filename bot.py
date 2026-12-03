@@ -14,8 +14,8 @@ from telebot import types
 from datetime import datetime, timedelta, timezone
 
 # ================= কনফিগারেশন =================
-HOST_BOT_TOKEN = os.getenv("HOST_BOT_TOKEN", "YOUR_HOST_BOT_TOKEN_HERE")  # @BotFather থেকে নেওয়া টোকেন
-ADMIN_IDS = [8766653823]                                                  # আপনার নিজের Telegram User ID দিন
+HOST_BOT_TOKEN = os.getenv("9083928456:AAHpzhaECcOln6H8bfCNCun7ZU_D1VCBfQk", "YOUR_HOST_BOT_TOKEN_HERE")  # @BotFather থেকে নেওয়া টোকেন
+ADMIN_IDS = [6949601657]                                                  # আপনার নিজের Telegram User ID দিন
 DEFAULT_OXAPAY_KEY = os.getenv("OXAPAY_API_KEY", "YOUR_OXAPAY_API_KEY")   # OxaPay Merchant API Key (/admin থেকেও বদলানো যাবে)
 # ==============================================
 
