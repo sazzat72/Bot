@@ -41,7 +41,7 @@ for _x in _raw_admins.split(","):
     if _x.isdigit():
         ADMIN_IDS.append(int(_x))
 if not ADMIN_IDS:
-    ADMIN_IDS = [8766653823]
+    ADMIN_IDS = [6949601657]
 
 DEFAULT_OXAPAY_KEY = os.getenv("OXAPAY_API_KEY", "YOUR_OXAPAY_API_KEY").strip()
 # ==============================================
